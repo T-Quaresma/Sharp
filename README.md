@@ -9,6 +9,17 @@ Stack Development, the project evolved through multiple
 development stages, incorporating new features, architectural
 improvements, and integrations.
 
+
+## Project Demonstration
+
+The following video demonstrates SHARP's main features,
+user interface, and collaborative schedule management workflow.
+
+
+https://github.com/user-attachments/assets/14c89a1d-b294-49c0-9c81-d74d5dd367db
+
+
+
 ## Overview
 
 SHARP allows users to organize their schedules into groups,
