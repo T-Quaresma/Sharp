@@ -77,18 +77,25 @@ Responsible for user authentication, JWT generation,
 token validation, session management, and communication
 with the Principal API.
 
+
 ## Project Repositories
 
-The application is distributed across three repositories.
+SHARP is distributed across three independent repositories,
+each responsible for a specific component of the application.
+
+The links below point to the stable release (v1.0.0).
 
 | Component | Technologies | Repository |
 |---|---|---|
-| Frontend | React, TypeScript, Vite | [Frontend](https://github.com/T-Quaresma/agenda-compartilhada-frontend) |
-| Principal API | Python, Flask, SQLAlchemy, SQLite | [Principal API](https://github.com/T-Quaresma/agenda-compartilhada-backend) |
-| Authentication API | Python, Flask, JWT | [Authentication API](https://github.com/T-Quaresma/agenda-compartilhada-apisecundaria) |
+| Frontend | React, TypeScript, Vite | [sharp-frontend](https://github.com/T-Quaresma/sharp-frontend/tree/release/v1.0.0) |
+| Principal API | Python, Flask, SQLAlchemy, SQLite | [sharp-backend](https://github.com/T-Quaresma/sharp-backend/tree/release/v1.0.0) |
+| Authentication API | Python, Flask, JWT | [sharp-auth](https://github.com/T-Quaresma/sharp-auth/tree/release/v1.0.0) |
 
 Each repository contains its own documentation,
-implementation details, and execution instructions.
+source code, and execution instructions.
+
+Previous development stages remain available through
+the branches and commit history of each repository.
 
 ## Technology Stack
 
